@@ -12,9 +12,9 @@
 #include <functional>
 #include <limits>
 #include <memory>
-#include <numbers>
+// #include <numbers>  // C++20 - not fully supported in GCC 9
 #include <optional>
-#include <source_location>
+// #include <source_location>  // C++20 - not fully supported in GCC 9
 #include <tuple>
 #include <type_traits>
 #include <utility>
@@ -33,7 +33,7 @@
 #include <map>
 #include <queue>
 #include <set>
-#include <span>
+// #include <span>  // C++20 - not fully supported in GCC 9
 #include <unordered_map>
 #include <unordered_set>
 #include <vector>
@@ -52,7 +52,7 @@
 /* thread support */
 #include <atomic>
 #include <condition_variable>
-#include <execution>
+// #include <execution>  // C++17 parallel algorithms - requires TBB
 #include <mutex>
 #include <thread>
 

@@ -12,7 +12,7 @@ add_option(ENABLE_SANITIZERS "Enables fsan sanitizers")
 add_option(ENABLE_STATIC_ANALYSIS "Enables clang-tidy static analysis")
 
 logged_set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fPIC -march=native")
-logged_set(CMAKE_CXX_STANDARD 23)
+logged_set(CMAKE_CXX_STANDARD 20)
 logged_set(CMAKE_CXX_STANDARD_REQUIRED ON)
 logged_set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 logged_set(CMAKE_INTERPROCEDURAL_OPTIMIZATION TRUE)
